@@ -1,0 +1,24 @@
+{
+ "dev": [
+  ["What does revenue mean?", 1], ["how do I calculate profit", 2], ["gross vs net profit", 3],
+  ["explain cash flow to me", 4], ["how do I read a balance sheet", 6], ["what counts as an asset", 8],
+  ["working capital meaning", 10], ["is a current ratio below 1 bad", 11], ["how many units must I sell to break even", 13],
+  ["is rent a fixed cost", 14], ["what does accounts payable mean", 16], ["what is security or collateral for a loan", 20],
+  ["what's the weather today", null], ["who won the cricket match", null], ["tell me a joke", null],
+  ["how do I bake a cake", null], ["what is the capital of France", null], ["best phone to buy", null]
+ ],
+ "test": [
+  ["define turnover or sales revenue", 1], ["what's left after costs are subtracted, is that profit?", 2],
+  ["difference between net profit and gross profit", 3], ["why is my company profitable but has no cash", 5],
+  ["what is a P&L", 7], ["what is a profit and loss statement", 7], ["what are liabilities in simple words", 9],
+  ["how is the current ratio calculated", 11], ["what does a high debt to equity ratio mean", 12],
+  ["fixed and variable costs examples", 14], ["money customers owe me is called what", 15],
+  ["clients keep paying me late, what can I do", 17], ["what will the bank look at when I apply for a loan", 18],
+  ["how do credit scores work", 19], ["what does depreciation mean for a machine", 21],
+  ["help me plan a budget for my shop", 22], ["how big should my rainy day fund be", 23],
+  ["can I use my personal account for my business", 24], ["what does a bookkeeper record", 25], ["break even formula", 13],
+  ["how do I learn to swim", null], ["who is the prime minister", null], ["recommend a good movie", null],
+  ["how do I fix my laptop screen", null], ["what time is it", null], ["write me a poem about rain", null],
+  ["how tall is mount everest", null], ["what is the best diet", null]
+ ]
+}
